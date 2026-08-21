@@ -19,7 +19,18 @@ Mostly clinic software, agent tooling, and things that should have been simpler 
 
 <div align="center">
 
-<img src=".github/images/metrics-overview.svg" width="100%" alt="Language and activity overview" />
+<a href="https://github.com/Abaans?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Abaans&show_icons=true&hide_border=true&hide_title=true&theme=github_dark&icon_color=2f81f7&text_color=7d8590&bg_color=0d1117" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Abaans&show_icons=true&hide_border=true&hide_title=true&icon_color=0969da&text_color=59636e&bg_color=ffffff" height="150" alt="GitHub stats" />
+  </picture>
+</a>
+<a href="https://github.com/Abaans?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Abaans&layout=compact&hide_border=true&hide_title=true&theme=github_dark&text_color=7d8590&bg_color=0d1117" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abaans&layout=compact&hide_border=true&hide_title=true&text_color=59636e&bg_color=ffffff" height="150" alt="Most used languages" />
+  </picture>
+</a>
 
 </div>
 
