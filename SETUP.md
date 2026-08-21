@@ -25,12 +25,15 @@ Once it is on, regenerate the assets (below) and every grid fills in.
 | `banner.svg`, `banner-dark.svg` | `.github/scripts/make-banner.mjs`, committed | no |
 | `snake*.svg` | [Platane/snk](https://github.com/Platane/snk) | no |
 | `pacman*`, `breakout*`, `galaga*`, `puzzle-bobble*`, `bomberman*`, `minesweeper*` | [abozanona/pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph) | no |
-| Stats + language cards | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats), hosted | no |
+| `stats.svg`, `stats-dark.svg` | `.github/scripts/make-stats.mjs`, committed | a token to read the API |
 
 Every SVG lives in `.github/images/` and is referenced by a `<picture>` tag with a
-`-dark` variant, so the profile follows the viewer's theme. The stats cards are
-hosted URLs rather than committed files — they need no token and stay current on
-their own, at the cost of depending on someone else's uptime.
+`-dark` variant, so the profile follows the viewer's theme.
+
+Nothing here is a hosted image. The obvious shortcut is github-readme-stats, but
+it was returning **503** while this was being built — a hosted card is a live
+dependency that takes your profile down with it. Every asset is a plain SVG in
+this repo instead.
 
 ## Regenerating the arcade locally
 
@@ -46,6 +49,20 @@ directly:
 ```bash
 git clone --depth 1 --branch v3.5.0 https://github.com/Platane/snk.git /tmp/snk && cd /tmp/snk && INPUT_GITHUB_USER_NAME=Abaans INPUT_OUTPUTS=$'out/snake.svg?palette=github-light\nout/snake-dark.svg?palette=github-dark' node svg-only/dist/index.js && cp out/snake*.svg ~/Documents/Abaans/.github/images/
 ```
+
+## Regenerating the stats card
+
+```bash
+cd ~/Documents/Abaans && GITHUB_TOKEN=$(gh auth token) node .github/scripts/make-stats.mjs
+```
+
+Deliberately **not** wired into the workflow. Run there, it would authenticate as
+`GITHUB_TOKEN`, which sees only public data, and would quietly overwrite a
+private-inclusive card with a thinner public-only one every night. Regenerate it
+by hand when the numbers are worth refreshing.
+
+The card emits aggregate counts only — no repository, org or account names — which
+is what keeps it on the right side of the privacy guard.
 
 ## The nightly workflow
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-label="GitHub statistics for Abaans">
+  <defs>
+    <clipPath id="barclip"><rect x="60" y="172" width="880" height="8" rx="4"/></clipPath>
+  </defs>
+
+  <rect width="1000" height="232" fill="#0d1117"/>
+
+  <text x="60" y="44" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.4">AT A GLANCE</text>
+  <rect x="60" y="56" width="880" height="1" fill="#21262d"/>
+
+  <text x="60" y="96" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700">558</text>
+    <text x="60" y="118" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">CONTRIBUTIONS</text>
+    <text x="210" y="96" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700">14</text>
+    <text x="210" y="118" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">REPOSITORIES</text>
+    <text x="360" y="96" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700">7</text>
+    <text x="360" y="118" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">STARS EARNED</text>
+    <text x="510" y="96" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700">3</text>
+    <text x="510" y="118" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">FOLLOWERS</text>
+
+  <text x="60" y="160" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.4">LANGUAGES BY BYTES</text>
+  <rect x="60" y="172" width="880" height="8" rx="4" fill="#161b22"/>
+    <g clip-path="url(#barclip)"><rect x="60.00" y="172" width="572.28" height="8" fill="#b07219"/><rect x="632.28" y="172" width="144.40" height="8" fill="#3178c6"/><rect x="776.68" y="172" width="140.60" height="8" fill="#e34c26"/><rect x="917.28" y="172" width="7.28" height="8" fill="#f1e05a"/><rect x="924.55" y="172" width="6.19" height="8" fill="#663399"/><rect x="930.75" y="172" width="9.25" height="8" fill="#8b949e"/></g>
+    <circle cx="64" cy="200" r="4" fill="#b07219"/>
+    <text x="74" y="204" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">Java 65.0%</text>
+    <circle cx="168" cy="200" r="4" fill="#3178c6"/>
+    <text x="178" y="204" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">TypeScript 16.4%</text>
+    <circle cx="311.6" cy="200" r="4" fill="#e34c26"/>
+    <text x="321.6" y="204" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">HTML 16.0%</text>
+    <circle cx="415.6" cy="200" r="4" fill="#f1e05a"/>
+    <text x="425.6" y="204" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">JavaScript 0.8%</text>
+    <circle cx="552.6" cy="200" r="4" fill="#663399"/>
+    <text x="562.6" y="204" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">CSS 0.7%</text>
+    <circle cx="643.4" cy="200" r="4" fill="#8b949e"/>
+    <text x="653.4" y="204" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">Other 1.1%</text>
+</svg>
